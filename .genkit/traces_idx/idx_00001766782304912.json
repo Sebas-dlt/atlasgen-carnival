@@ -1,0 +1,12 @@
+{"id":"4831b452e189937aba3a0427cb6bbb21","type":"flow","start":1766782398791,"name":"semanticSearch","status":0}
+{"id":"4831b452e189937aba3a0427cb6bbb21","type":"flow","start":1766782398791,"name":"semanticSearch","end":1766782400723.1943,"status":2}
+{"id":"05e482a1c6962622d6d0722bea89bbf5","type":"flow","start":1766782400743,"name":"generateRecommendations","status":0}
+{"id":"05e482a1c6962622d6d0722bea89bbf5","type":"flow","start":1766782400743,"name":"generateRecommendations","end":1766782401857.0317,"status":2}
+{"id":"7d730edc03249eddd24989583ea58bdf","type":"flow","start":1766782401874,"name":"buildItinerary","status":0}
+{"id":"7d730edc03249eddd24989583ea58bdf","type":"flow","start":1766782401874,"name":"buildItinerary","end":1766782404053.3337,"status":2}
+{"id":"fd875399d0c85a121696ea770e24ff90","type":"tool","start":1766782404065,"name":"getCrowdDensity","status":0}
+{"id":"fd875399d0c85a121696ea770e24ff90","type":"tool","start":1766782404065,"name":"getCrowdDensity","end":1766782404066.1228,"status":0}
+{"id":"7b331ceecdbb39cbec7316b5462502cf","type":"tool","start":1766782404069,"name":"getGuideAudioByLocation","status":0}
+{"id":"7b331ceecdbb39cbec7316b5462502cf","type":"tool","start":1766782404069,"name":"getGuideAudioByLocation","end":1766782405362.7036,"status":0}
+{"id":"f193dd603f8cc0fa2d0a61c66aaabaf0","type":"tool","start":1766782405367,"name":"recalculateRoute","status":0}
+{"id":"f193dd603f8cc0fa2d0a61c66aaabaf0","type":"tool","start":1766782405367,"name":"recalculateRoute","end":1766782405368.0151,"status":0}
